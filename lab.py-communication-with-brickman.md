@@ -17,4 +17,9 @@ Now an remaining issue is that we are leaving the user in the dark about, what i
 # logistics
 Now we have the brickman package on ev3dev which is probably not going to get updates for jessie. We need to figure out what changes we can make so that modified/unmodified versions of brickman/robertalab won't get worse.
 
-_TODO: add a matrix here_
+|Brickman UI|RobertabLab (this)|Description  |
+|-----------|------------------|-------------|
+|old        |old               |[#30](https://github.com/OpenRoberta/robertalab-ev3dev/issues/30)|
+|new        |old               |we might briefly flash the 'connecting ...' text | 
+|old        |new               |when we press connect and have not sent the code, ignore all additional connect attempts |
+|new        |new               |all good|
