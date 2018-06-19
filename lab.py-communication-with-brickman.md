@@ -14,12 +14,14 @@ We should fix this by making the connect-button insensitive right after we call
 
 Now an remaining issue is that we are leaving the user in the dark about, what is going on between 'pressing connect' and the pairing dialog showing up. Ideally we can bring the pairing dialog up right away, but show 'connecting ...' and replace it with the code when we are connected.
 
+Also for the cases we're still running the old UI, we need to at least handle when people press connect multiple times. _TODO: needs testing__
+
 # logistics
 Now we have the brickman package on ev3dev which is probably not going to get updates for jessie. We need to figure out what changes we can make so that modified/unmodified versions of brickman/robertalab won't get worse.
 
 |Brickman UI|RobertabLab (this)|Description  |
 |-----------|------------------|-------------|
 |old        |old               |[#30](https://github.com/OpenRoberta/robertalab-ev3dev/issues/30)|
-|new        |old               |we might briefly flash the 'connecting ...' text | 
-|old        |new               |when we press connect and have not sent the code, ignore all additional connect attempts |
+|new        |old               |we might briefly flash the 'connecting ...' text| 
+|old        |new               |connect can be presses multiple times|
 |new        |new               |all good|
